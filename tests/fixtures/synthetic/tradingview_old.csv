@@ -1,0 +1,5 @@
+Trade #,Type,Signal,Date/Time,Price USD,Contracts,Profit USD,Profit %,Cum. Profit USD,Cum. Profit %,Run-up USD,Run-up %,Drawdown USD,Drawdown %
+1,Entry long,Long,2026-02-02 10:00,2000.00,10,,,,,,,,
+1,Exit long,TP,2026-02-02 15:00,2030.00,10,300.00,1.50,300.00,3.00,310.00,1.55,40.00,0.20
+2,Entry short,Short,2026-07-06 09:00,2100.00,10,,,,,,,,
+2,Exit short,SL,2026-07-06 12:00,2115.50,10,-155.00,-0.74,145.00,1.41,20.00,0.10,155.00,0.74

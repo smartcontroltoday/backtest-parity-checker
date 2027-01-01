@@ -1,0 +1,7 @@
+Trade number,Type,Date and time,Signal,Price USD,Size (qty),Size (value),Net PnL USD,Return %,Favorable excursion USD,Favorable excursion %,Adverse excursion USD,Adverse excursion %,Cumulative PnL USD,Cumulative PnL %,Duration (bars)
+1,Exit long,2026-02-02 15:00,TP,2030.00,10,20000,300.00,1.50,310.00,1.55,-40.00,-0.20,300.00,3.00,5
+1,Entry long,2026-02-02 10:00,Long,2000.00,10,20000,300.00,1.50,310.00,1.55,-40.00,-0.20,300.00,3.00,5
+2,Exit short,2026-07-06 12:00,SL,2115.50,10,21000,-155.00,-0.74,20.00,0.10,-155.00,-0.74,145.00,1.41,3
+2,Entry short,2026-07-06 09:00,Short,2100.00,10,21000,-155.00,-0.74,20.00,0.10,-155.00,-0.74,145.00,1.41,3
+3,Exit long,2026-07-08 16:00,Open,2105.00,10,21000,50.00,0.24,60.00,0.29,-10.00,-0.05,195.00,1.92,2
+3,Entry long,2026-07-08 14:00,Long,2100.00,10,21000,50.00,0.24,60.00,0.29,-10.00,-0.05,195.00,1.92,2
