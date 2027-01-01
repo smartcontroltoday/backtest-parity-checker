@@ -1,0 +1,2 @@
+# Fixtures are compared by checksum: no line-ending conversion.
+tests/fixtures/** -text

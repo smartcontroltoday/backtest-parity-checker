@@ -1,0 +1,42 @@
+[project]
+name = "backtest-parity-checker"
+version = "0.1.0"
+description = "Compare the trade lists of MetaTrader 5, TradingView and Python backtests and classify the differences"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "SmartControl" }]
+requires-python = ">=3.12"
+dependencies = ["tzdata>=2026.1"]
+
+[project.scripts]
+parity = "parity.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.12.6,<0.13.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "parity"
+
+[dependency-groups]
+dev = ["hypothesis", "mypy", "pytest", "ruff"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF", "C4", "PT", "DTZ", "RET"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["helpers", "parity"]
+
+[tool.mypy]
+strict = true
+packages = ["parity"]
+mypy_path = "src"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
