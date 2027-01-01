@@ -11,7 +11,7 @@ It is a command line tool in Python with no dependencies except time zone data.
 Needs [uv](https://docs.astral.sh/uv/).
 
 ```bash
-git clone <this repository> backtest-parity-checker
+git clone https://github.com/smartcontroltoday/backtest-parity-checker.git
 cd backtest-parity-checker
 uv run parity demo
 ```
