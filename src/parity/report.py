@@ -184,7 +184,8 @@ table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nu
 th, td { text-align: left; vertical-align: top; padding: .3rem .6rem; border-bottom: 1px solid var(--line); }
 th { background: var(--soft); } td.n, th.n { text-align: right; white-space: nowrap; }
 .cls { border: 1px solid currentColor; border-radius: .3rem; padding: 0 .35rem; font-size: .8rem; white-space: nowrap; }
-.unexplained { color: light-dark(#c2410c, #fb923c); } .missing_trade, .extra_trade { color: light-dark(#7e22ce, #c084fc); }
+.unexplained { color: light-dark(#c2410c, #fb923c); }
+.missing_trade, .extra_trade { color: light-dark(#7e22ce, #c084fc); }
 .note { opacity: .75; font-size: .9rem; }
 """
 
